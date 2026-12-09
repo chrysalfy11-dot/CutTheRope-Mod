@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
+    <img src="logo.png" alt="CutTheRope-Mod" width="520">
+  </picture>
+</p>
+
 # CutTheRope-Mod
 
 A mod for **Cubes and Portals** that brings Om Nom and the mechanics of *Cut the Rope* into the
