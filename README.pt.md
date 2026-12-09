@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
+    <img src="logo.png" alt="CutTheRope-Mod" width="340">
+  </picture>
+</p>
+
 # CutTheRope-Mod
 
 Um mod para o **Cubes and Portals** que traz o Om Nom e as mecânicas do *Cut the Rope* para o mundo
