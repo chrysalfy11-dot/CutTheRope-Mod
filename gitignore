@@ -1,0 +1,8 @@
+# Python dos geradores de modelo
+__pycache__/
+*.pyc
+
+# arquivos soltos de teste e de editor
+*.swp
+*~
+.DS_Store
