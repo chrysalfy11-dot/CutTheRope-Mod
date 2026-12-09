@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
-    <img src="logo.png" alt="CutTheRope-Mod" width="520">
+    <img src="logo.png" alt="CutTheRope-Mod" width="340">
   </picture>
 </p>
 
