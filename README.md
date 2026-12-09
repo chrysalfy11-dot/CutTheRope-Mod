@@ -14,8 +14,8 @@ the little green monster open his mouth and catch it in mid-air.
 > Unofficial fan project. Not affiliated with, endorsed by or connected to ZeptoLab.
 > *Cut the Rope* and Om Nom belong to ZeptoLab — this mod is a tribute made by a fan.
 
-![version](https://img.shields.io/badge/version-2.3.0-green)
-![game](https://img.shields.io/badge/Cubes%20and%20Portals-0.21.0--alpha.7-blue)
+![version](https://img.shields.io/badge/version-1.0.1-green)
+![game](https://img.shields.io/badge/Cubes%20and%20Portals-0.22.0--alpha.1-blue)
 
 ## What's in it
 
