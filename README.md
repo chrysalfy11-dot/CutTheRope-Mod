@@ -133,7 +133,14 @@ They need `numpy` and `Pillow`.
 
 ## License
 
-The Luau code and the Python generators in this repository are free for you to read, change and
-learn from. Everything that comes from *Cut the Rope* — the character, the sounds, the look — stays
-with ZeptoLab, so this mod is published as a non-commercial fan work and not under a license that
-would pretend otherwise.
+Three kinds of file, three sets of terms. [NOTICE](NOTICE) lists exactly which files fall where.
+
+- **The code** — the Luau source, the Python generators and the documentation — is under the
+  **MIT License** ([LICENSE](LICENSE)): use it, change it, learn from it.
+- **The art made for this mod** — the bubble, the star, the ramp, the rope, the box and the spawn
+  egg — is under **CC BY 4.0** ([LICENSE-ASSETS](LICENSE-ASSETS)): reuse it anywhere, even
+  commercially, as long as you credit it.
+- **What comes from *Cut the Rope*** — the sounds, the candy artwork, Om Nom and the logos —
+  belongs to ZeptoLab, and nothing here grants any right over it.
+
+This mod is an unofficial, non-commercial fan project.
