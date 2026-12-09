@@ -16,13 +16,13 @@ Todas as mudanças que valem a pena contar, da mais nova para a mais antiga.
 - A bolha e o doce pararam de girar junto com a câmera: o doce virou um modelo 3D com desenho dos
   dois lados (`candy_world.gltf`).
 
-## b0.4
+## b0.4a
 - Os olhos do Om Nom passeiam e ele pisca enquanto está parado.
 - A estrela gira mais devagar e brilha mais; dá para quebrá-la e receber o item de volta.
 - Bolha e estrela podem ser postas em cima da rampa, no caminho do doce.
 - Se ele abrir a boca e o doce cair longe, ele fica triste.
 
-## 2.1.0
+## b0.4
 - A bolha virou um modelo 3D de verdade, com reflexos pintados, e ganhou ícone de item.
 - Sons novos: `sad` quando ele fica triste, `star1` e `star2` nas estrelas que o doce pega.
 
