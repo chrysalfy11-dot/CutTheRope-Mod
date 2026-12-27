@@ -14,8 +14,8 @@ monstrinho verde abrir a boca e pegar o doce no ar.
 > Projeto de fã, não oficial. Sem qualquer ligação com a ZeptoLab.
 > *Cut the Rope* e o Om Nom são da ZeptoLab — este mod é uma homenagem feita por um fã.
 
-![versão](https://img.shields.io/badge/vers%C3%A3o-1.0.1-green)
-![jogo](https://img.shields.io/badge/Cubes%20and%20Portals-0.22.0--alpha.1-blue)
+![versão](https://img.shields.io/badge/vers%C3%A3o-1.0.2-green)
+![jogo](https://img.shields.io/badge/Cubes%20and%20Portals-0.25.0--alpha.1-blue)
 
 ## O que tem dentro
 
@@ -46,6 +46,12 @@ volta a cair.
 
 **A rampa.** Um escorregador de papelão. O doce que cai nela desce, passa de uma rampa para a outra
 e sai disparado pela ponta de baixo — é o jeito de guiar o doce pela sala até o Om Nom.
+
+**A almofada de ar.** Ao pôr, ela fica de frente para a câmera — o bico aponta para você, como os
+blocos do Create. Com Shift apertado, o bico aponta para onde você está olhando. Um clique rápido solta
+um soprinho que empurra o doce de leve — pendurado na corda, dentro da bolha ou voando solto. Segurando
+o clique ela solta todo o ar de uma vez: um sopro forte que joga o doce bem mais longe, e depois ela
+enche de novo devagar.
 
 **Doce no chão** empilha até seis por bloco. Agachado com o doce na mão você deixa um no chão;
 agachado de mão vazia você pega um de volta.
@@ -79,7 +85,10 @@ No jogo, `F5` recarrega os mods sem fechar nada.
 | **Cortar a corda** | Segure o botão direito perto dela e mexa a câmera para a esquerda ou direita |
 | Estourar a bolha | Clique nela |
 | Quebrar estrela ou bolha vazia | Clique esquerdo (o item volta para a bolsa) |
-| Pôr bolha / estrela | Clique direito num bloco (fica do lado de onde você clicou, ou em cima) |
+| Pôr bolha / estrela / almofada | Clique direito num bloco (fica do lado de onde você clicou, ou em cima) |
+| Mirar a almofada | Ela é posta de frente para você; com Shift, aponta para onde você olha |
+| Soprinho / sopro forte | Clique na almofada / segure o clique nela |
+| Quebrar a almofada (volta para a bolsa) | Shift + clique esquerdo nela |
 | Dar doce na mão | Clique direito nele com o doce |
 | Sentar / levantar | Agachado, clique direito nele de mão vazia |
 | Deixar doce no chão | Agachado, clique direito no chão com o doce |
@@ -96,6 +105,7 @@ Todas sem forma (shapeless).
 | Rampa | 3 papéis + 1 corda | 2 |
 | Bolha | 2 papéis + 1 corante azul | 2 |
 | Estrela | 2 corantes amarelos + 1 branco | 1 |
+| Almofada de ar | 2 papéis + 1 corante vermelho + 1 amarelo | 1 |
 | Ovo do Om Nom | 1 ovo + 2 doces + 1 corante lima | 1 |
 | Caixa "Feed with Candy" | 4 papéis + 1 doce | 1 |
 
@@ -120,6 +130,8 @@ Todos os modelos são gerados por Python, sem Blender:
 | `make_candy.py` | `candy_world.gltf` — o doce que fica pendurado na corda |
 | `make_bubble.py` | `bubble.gltf` e os reflexos pintados nela |
 | `make_star.py` | `star.gltf` — a estrela de cinco pontas |
+| `make_cushion.py` | `cushion0..4.gltf` — a almofada de ar, de cheia a quase vazia |
+| `make_sprites.py` | `rope_held` e `zeptolab_held` — os itens que são só ícone, como plaquinha de pixels |
 
 Rode qualquer um deles de dentro da pasta `cuttherope` (`python3 make_star.py`) para refazer aquele
 arquivo. Eles precisam de `numpy` e `Pillow`.
@@ -138,7 +150,7 @@ está em qual grupo.
 
 - **O código** — o fonte em Luau, os geradores em Python e a documentação — está sob a **Licença
   MIT** ([LICENSE](LICENSE)): pode usar, mudar e aprender.
-- **A arte feita para este mod** — a bolha, a estrela, a rampa, a corda, a caixa e o ovo — está sob
+- **A arte feita para este mod** — a bolha, a estrela, a almofada de ar, a rampa, a corda, a caixa e o ovo — está sob
   **CC BY 4.0** ([LICENSE-ASSETS](LICENSE-ASSETS)): pode reusar onde quiser, até comercialmente,
   desde que dê o crédito.
 - **O que vem do *Cut the Rope*** — os sons, a arte do doce, o Om Nom e os logos — é da ZeptoLab, e
